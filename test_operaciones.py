@@ -1,7 +1,9 @@
-from operaciones import multiplicar
+from operaciones import multiplicar, sumar
 
-resultado = multiplicar(2, 5)
+resultado1 = multiplicar(2, 5)
+resultado2 = sumar(3, 2)
 
-assert resultado == 10
+assert resultado1 == 10
+assert resultado2 == 5
 
-print("Test aprobado")
+print("Tests aprobados")
